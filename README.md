@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ScottS45/mouse-setup/releases/latest"><strong>Download the latest release</strong></a>
   &nbsp;·&nbsp;
-  Windows 10 and 11 (64-bit) &nbsp;·&nbsp; Built in C with Win32
+  Windows 10 and 11 (64-bit)
 </p>
 
 <p align="center">
