@@ -29,6 +29,10 @@ In my testing, Mouse Setup used **about 1.9 MiB of RAM** in the system tray. Tha
 - **Pointer spotlight.** Enable **Shake mouse to find pointer** or use the shortcut below. The spotlight holds the pointer in place while you look for it.
 - **Click highlights.** Show click circles for demos and screen sharing, with separate colors for left and right clicks.
 
+## Development
+
+Mouse Setup was developed in **C** using the **Windows API**, with AI assistance. The included C example demonstrates reading the Windows double-click setting and is independent of the application.
+
 ## Keyboard shortcuts
 
 | Shortcut | Action |
