@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ScottS45/mouse-setup/releases/latest"><strong>Download the latest release</strong></a>
   &nbsp;·&nbsp;
-  Windows 10 and 11 (64-bit)
+  Windows 10 and 11 (64-bit) &nbsp;·&nbsp; Built in C with Win32
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ## Why I built it
 
-I wanted my mouse buttons set up a certain way, and I kept losing the pointer across four monitors of different sizes. Mouse Setup puts button remapping and a pointer finder in one tray app.
+I couldn’t get my mouse buttons set up the way I wanted with Logitech’s software, so I switched to a separate mouse utility. That worked fine — until I finally got tired of losing track of the cursor across my four monitors of different sizes and decided it was time to do something about it.
 
 ## Memory use
 
